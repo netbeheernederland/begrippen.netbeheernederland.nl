@@ -175,6 +175,15 @@
     skos:prefLabel "transporteenheid"@nl ;
     adms:status status:submitted .
 
+:z7chc a skos:Concept ;
+    skos:broader :a4ejc ;
+    skos:definition "mate waarin een energienet of deel daarvan het uitvallen van één of meer onderdelen moet kunnen opvangen zonder langdurige onderbreking van het energietransport"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "storingsreserveniveau"@nl ;
+    skos:scopeNote "Gangbare waarden zijn N-0 (geen uitval op te vangen), N-1 (uitval van één onderdeel op te vangen) en N-2 (uitval van twee onderdelen op te vangen)."@nl,
+        "Wat als een langdurige onderbreking geldt, verschilt per systeemvlak: hoe lager het systeemvlak, hoe langer de geaccepteerde onderbrekings- of omschakeltijd doorgaans is (van vrijwel direct zonder onderbreking op de hoogste systeemvlakken tot de benodigde omschakeltijd op lagere systeemvlakken)."@nl ;
+    adms:status status:submitted .
+
 :xfw8a a skos:Concept ;
     skos:broader :a4ejc ;
     skos:definition "grootst mogelijke transportroute in een energienet die in elke bedieningssituatie als één ondeelbare eenheid voor transportcapaciteit geldt"@nl ;
