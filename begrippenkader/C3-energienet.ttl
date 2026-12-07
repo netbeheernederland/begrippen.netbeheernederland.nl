@@ -139,7 +139,7 @@
 
 :n4sk8 a skos:Concept ;
     skos:broader :a4ejc ;
-    skos:definition "locatie in een energienet waar energiestromen worden verdeeld, omgezet of geregeld"@nl ;
+    skos:definition "locatie in een energienet waar energiestromen worden verdeeld, omgezet, geregeld, geschakeld of overgedragen, of waar een voor de transportcapaciteit relevante overgang tussen netdelen plaatsvindt"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "knooppunt"@nl ;
     adms:status status:submitted .
@@ -168,87 +168,122 @@
     skos:prefLabel "transportcapaciteit"@nl ;
     adms:status status:valid .
 
+:wrqpc a skos:Concept ;
+    skos:broader :a4ejc ;
+    skos:definition "samenhangende transportmogelijkheid in een energienet waarvan de aanwezige transportcapaciteit, gegeven een bepaald storingsreserveniveau, niet onafhankelijk kan worden opgesplitst"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "transporteenheid"@nl ;
+    adms:status status:submitted .
+
+:xfw8a a skos:Concept ;
+    skos:broader :a4ejc ;
+    skos:definition "grootst mogelijke transportroute in een energienet die in elke bedieningssituatie als één ondeelbare eenheid voor transportcapaciteit geldt"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "routedeel"@nl ;
+    adms:status status:submitted .
+
+:76794 a skos:Concept ;
+    skos:broader :a4ejc ;
+    skos:definition "kleinste functionele onderdeel op een specifieke locatie in een energienet dat is bedoeld om een energiedrager te geleiden"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "geleidend netelement"@nl ;
+    adms:status status:submitted .
+
+:w8e9z a skos:Concept ;
+    dct:source :qyewj ;
+    skos:altLabel "netvlak"@nl ;
+    skos:broader :a4ejc ;
+    skos:definition "laag van een energienet die wordt onderscheiden naar de transport- en aansluitmogelijkheden die zij biedt"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "systeemvlak"@nl ;
+    adms:status status:submitted .
+
 :esdhd a skos:Concept ;
     skos:altLabel "EHS"@nl ;
     skos:broader :w8e9z ;
-    skos:definition "spanningsniveau van 220 kV of hoger"@nl ;
+    skos:definition "systeemvlak voor elektriciteit dat in beginsel netdelen met een spanning vanaf 220 kV omvat, met inbegrip van de transformatoren naar het systeemvlak hoogspanning"@nl ;
     skos:inScheme <> ;
-    skos:prefLabel "extrahoogspanning"@nl ;
-    skos:scopeNote "Spanningsniveaus worden op verschillende manieren gedefinieerd. Deze definitie gaat uit van de door netbeheerders meest gebruikte indeling. Andere indelingen kennen vaak geen extrahoogspanning."@nl ;
-    adms:status status:submitted .
-
-:irw4s a skos:Concept ;
-    skos:altLabel "TS"@nl ;
-    skos:broader :w8e9z ;
-    skos:definition "spanningsniveau van doorgaans 25 kV of hoger en lager dan 110 kV"@nl ;
-    skos:inScheme <> ;
-    skos:prefLabel "tussenspanning"@nl ;
-    skos:scopeNote "Spanningsniveaus worden op verschillende manieren gedefinieerd. Deze definitie gaat uit van de door netbeheerders meest gebruikte indeling. Andere indelingen kennen vaak geen tussenspanning."@nl ;
-    adms:status status:submitted .
-
-:mrhy7 a skos:Concept ;
-    skos:altLabel "MS"@nl ;
-    skos:broader :w8e9z ;
-    skos:definition "spanningsniveau hoger dan 1 kV in geval van wisselspanning en hoger dan 1,5 kV in geval van gelijkspanning en gewoonlijk lager dan 25 kV"@nl ;
-    skos:inScheme <> ;
-    skos:prefLabel "middenspanning"@nl ;
-    skos:scopeNote "Spanningsniveaus worden op verschillende manieren gedefinieerd. Deze definitie gaat uit van de door netbeheerders meest gebruikte indeling. Andere veelgebruikte bovengrenzen voor middenspanning zijn 35, 50 en 110 kV."@nl ;
+    skos:prefLabel "systeemvlak extrahoogspanning"@nl ;
     adms:status status:submitted .
 
 :p8zjw a skos:Concept ;
     skos:altLabel "HS"@nl ;
     skos:broader :w8e9z ;
-    skos:definition "spanningsniveau van 110 kV of hoger en lager dan 220 kV"@nl ;
+    skos:definition "systeemvlak voor elektriciteit dat in beginsel netdelen met een spanning van 110 kV tot 220 kV omvat"@nl ;
     skos:inScheme <> ;
-    skos:prefLabel "hoogspanning"@nl ;
-    skos:scopeNote "Spanningsniveaus worden op verschillende manieren gedefinieerd. Deze definitie gaat uit van de door netbeheerders meest gebruikte indeling. Andere veelgebruikte ondergrenzen voor hoogspanning zijn 1, 25, 35 en 50 kV. Er is niet altijd een bovengrens."@nl ;
+    skos:prefLabel "systeemvlak hoogspanning"@nl ;
+    adms:status status:submitted .
+
+:irw4s a skos:Concept ;
+    skos:altLabel "TS"@nl ;
+    skos:broader :w8e9z ;
+    skos:definition "systeemvlak voor elektriciteit dat in beginsel netdelen met een spanning van 25 kV tot 110 kV omvat, met inbegrip van de transformatoren tussen het systeemvlak hoogspanning en het systeemvlak tussenspanning"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "systeemvlak tussenspanning"@nl ;
+    adms:status status:submitted .
+
+:feztm a skos:Concept ;
+    skos:altLabel "trafo HS+TS/MS"@nl ;
+    skos:broader :w8e9z ;
+    skos:definition "systeemvlak voor elektriciteit dat de transformatietrap tussen het systeemvlak hoogspanning of tussenspanning en het systeemvlak middenspanning omvat"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "systeemvlak transformator HS+TS / MS"@nl ;
+    adms:status status:submitted .
+
+:mrhy7 a skos:Concept ;
+    skos:altLabel "MS"@nl ;
+    skos:broader :w8e9z ;
+    skos:definition "systeemvlak voor elektriciteit dat in beginsel netdelen met een spanning boven 1 kV tot 25 kV omvat"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "systeemvlak middenspanning"@nl ;
+    adms:status status:submitted .
+
+:wdx6w a skos:Concept ;
+    skos:altLabel "trafo MS/LS"@nl ;
+    skos:broader :w8e9z ;
+    skos:definition "systeemvlak voor elektriciteit dat de transformatietrap tussen het systeemvlak middenspanning en het systeemvlak laagspanning omvat"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "systeemvlak transformator MS/LS"@nl ;
     adms:status status:submitted .
 
 :qi8ja a skos:Concept ;
     skos:altLabel "LS"@nl ;
     skos:broader :w8e9z ;
-    skos:definition "spanningsniveau van 1 kV of lager in geval van wisselspanning en 1,5 kV of lager in geval van gelijkspanning"@nl ;
+    skos:definition "systeemvlak voor elektriciteit dat in beginsel netdelen met een spanning tot en met 1 kV omvat in geval van wisselspanning en 1,5 kV in geval van gelijkspanning"@nl ;
     skos:inScheme <> ;
-    skos:prefLabel "laagspanning"@nl ;
+    skos:prefLabel "systeemvlak laagspanning"@nl ;
     adms:status status:submitted .
 
-:w8e9z a skos:Concept ;
-    skos:broader :w9pqm ;
-    skos:definition "elektrisch spanningsbereik waarin een systeem opereert"@nl ;
+:6n8tj a skos:Concept ;
+    skos:broader :a4ejc ;
+    skos:definition "bereik van overdruk waarin een systeem opereert"@nl ;
     skos:inScheme <> ;
-    skos:prefLabel "spanningsniveau"@nl ;
+    skos:prefLabel "drukniveau"@nl ;
+    adms:status status:superseded .
+
+:anskq a skos:Concept ;
+    dct:source :tm373 ;
+    skos:altLabel "EHD"@nl ;
+    skos:broader :w8e9z ;
+    skos:definition "systeemvlak voor gas dat in beginsel netdelen met een overdruk van meer dan 8 bar omvat"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "systeemvlak extrahoge druk"@nl ;
     adms:status status:submitted .
 
 :9p2c3 a skos:Concept ;
     dct:source :tm373 ;
     skos:altLabel "HD"@nl ;
-    skos:broader :6n8tj ;
-    skos:definition "drukniveau hoger dan 200 mbar en lager dan of gelijk aan 8 bar"@nl ;
+    skos:broader :w8e9z ;
+    skos:definition "systeemvlak voor gas dat in beginsel netdelen met een overdruk van meer dan 200 mbar tot en met 8 bar omvat"@nl ;
     skos:inScheme <> ;
-    skos:prefLabel "hoge druk"@nl ;
-    adms:status status:submitted .
-
-:anskq a skos:Concept ;
-    dct:source :tm373 ;
-    skos:altLabel "EHD"@nl ;
-    skos:broader :6n8tj ;
-    skos:definition "drukniveau hoger dan 8 bar"@nl ;
-    skos:inScheme <> ;
-    skos:prefLabel "extrahoge druk"@nl ;
+    skos:prefLabel "systeemvlak hoge druk"@nl ;
     adms:status status:submitted .
 
 :f3ssk a skos:Concept ;
     dct:source :tm373 ;
     skos:altLabel "LD"@nl ;
-    skos:broader :6n8tj ;
-    skos:definition "drukniveau van 200 mbar of lager"@nl ;
+    skos:broader :w8e9z ;
+    skos:definition "systeemvlak voor gas dat in beginsel netdelen met een overdruk tot en met 200 mbar omvat"@nl ;
     skos:inScheme <> ;
-    skos:prefLabel "lage druk"@nl ;
-    adms:status status:submitted .
-
-:6n8tj a skos:Concept ;
-    skos:broader :w9pqm ;
-    skos:definition "bereik van overdruk waarin een systeem opereert"@nl ;
-    skos:inScheme <> ;
-    skos:prefLabel "drukniveau"@nl ;
+    skos:prefLabel "systeemvlak lage druk"@nl ;
     adms:status status:submitted .

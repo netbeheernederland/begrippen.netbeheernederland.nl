@@ -17,7 +17,7 @@
 
 :e8frg a skos:Concept ;
     dct:source :2i83j ;
-    skos:definition "het tijdelijk beschikbaar stellen van transportcapaciteit voor een aansluiting met een volledig variabel recht op transport"@nl ;
+    skos:definition "het tijdelijk beschikbaar stellen van transportcapaciteit voor een aansluiting met een volledig variabel transportrecht"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "transportvrijgave"@nl ;
     skos:scopeNote "De transportdienst wordt vrijgegeven op basis van restcapaciteit in het energienet."@nl ;
