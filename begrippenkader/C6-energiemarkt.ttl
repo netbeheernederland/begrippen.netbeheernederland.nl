@@ -93,16 +93,19 @@
 ### Einde NBility ###
 
 :m9e2q a skos:Concept ;
-    dct:source :6cpic ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energiewet, artikel 1.1"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.1&z=2026-07-01&g=2026-07-01> ] ;
     skos:broader :gnhiy ;
-    skos:definition "ieder die van een netbeheerder de beschikking heeft gekregen over een aansluiting"@nl ;
+    skos:definition "ieder die van een systeembeheerder de beschikking heeft gekregen over een aansluiting"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "aangeslotene"@nl ;
     adms:status status:valid .
 
 :3jypg a skos:Concept ;
     skos:broader :fqqa7 ;
-    skos:definition "plek waar zich het overdrachtspunt van een aansluiting of netkoppeling bevindt"@nl ;
+    skos:definition "plek waar zich het overdrachtspunt van een aansluiting of systeemkoppeling bevindt"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "aansluitlocatie"@nl ;
     adms:status status:valid .
@@ -123,40 +126,55 @@
     adms:status status:submitted .
 
 :97gd7 a skos:Concept ;
-    dct:source :qyewj ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ] ;
     skos:broader :wmkrz ;
-    skos:definition "eenheid die actief vermogen vanuit het net kan afnemen en in het net kan injecteren door omzetting van elektrische energie in een vorm van energie die kan worden opgeslagen, de opslag van die energie en de daaropvolgende omzetting van die energie in elektrische energie"@nl ;
+    skos:definition "eenheid die actief vermogen vanuit het energienet kan afnemen en in het net kan injecteren door omzetting van elektrische energie in een vorm van energie die kan worden opgeslagen, de opslag van die energie en de daaropvolgende omzetting van die energie in elektrische energie"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "elektriciteitsopslageenheid"@nl ;
     adms:status status:valid .
 
 :9x498 a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Systeemcode elektriciteit 2026, artikel 7.4"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052336&hoofdstuk=7&paragraaf=7.1&artikel=7.4&z=2026-10-01&g=2026-10-01> ] ;
     skos:broader :zh4p4 ;
     skos:definition "transportrecht dat altijd geldt"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "volledig vast transportrecht"@nl ;
-    adms:status status:submitted ;
-    foaf:page :xsjys .
+    adms:status status:submitted .
 
 :9yxny a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Systeemcode elektriciteit 2026, artikel 7.7"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052336&hoofdstuk=7&paragraaf=7.1&artikel=7.7&z=2026-10-01&g=2026-10-01> ] ;
     skos:altLabel "blokstroom"@nl ;
     skos:broader :s9htw ;
     skos:definition "transportrecht dat geldt gedurende vooraf vastgestelde tijdsblokken"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "tijdsblokgebonden transportrecht"@nl ;
-    adms:status status:submitted ;
-    foaf:page :xsjys .
+    adms:status status:submitted .
 
 :ad8dm a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Systeemcode elektriciteit 2026, artikel 7.6"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052336&hoofdstuk=7&paragraaf=7.1&artikel=7.6&z=2026-10-01&g=2026-10-01> ] ;
     skos:broader :s9htw ;
     skos:definition "transportrecht dat geldt gedurende een vooraf bepaald aandeel van de totale tijd, zonder koppeling aan vaste tijdstippen"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "tijdsduurgebonden transportrecht"@nl ;
-    adms:status status:submitted ;
-    foaf:page :xsjys .
+    adms:status status:submitted .
 
 :akq32 a skos:Concept ;
-    dct:source :qyewj ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ] ;
     skos:altLabel "slimme meter"@nl ;
     skos:broader :rnny7 ;
     skos:definition "meetinrichting die voldoet aan het Besluit op afstand uitleesbare meetinrichtingen"@nl ;
@@ -181,8 +199,14 @@
     adms:status status:submitted .
 
 :e2ifi a skos:Concept ;
-    dct:source :qyewj,
-        :tm373 ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ],
+        [
+        a foaf:Document ;
+        dct:title "Begrippencode gas TSB en DSB"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052329&z=2026-02-21&g=2026-02-21> ] ;
     skos:altLabel "SJA"@nl ;
     skos:broader :y4yex ;
     skos:definition "verwachte afname bij gestandaardiseerde condities en op basis van een genormaliseerd jaar"@nl ;
@@ -190,11 +214,14 @@
         "SJV"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "standaardjaarafname"@nl ;
-    skos:scopeNote "De regelgeving spreekt van afname op een aansluiting maar in de praktijk betreft dit de afname op een allocatiepunt bij een aansluiting of netgebied."@nl ;
+    skos:scopeNote "De regelgeving spreekt van afname op een aansluiting maar in de praktijk betreft dit de afname op een allocatiepunt bij een aansluiting of systeemgebied."@nl ;
     adms:status status:valid .
 
 :eyp3g a skos:Concept ;
-    dct:source :6cpic ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energiewet, artikel 1.1"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.1&z=2026-07-01&g=2026-07-01> ] ;
     skos:broader :gnhiy ;
     skos:definition "administratief punt waar energie-uitwisseling wordt toegerekend aan een marktdeelnemer"@nl ;
     skos:inScheme <> ;
@@ -210,13 +237,16 @@
     adms:status status:valid .
 
 :jdy8n a skos:Concept ;
-    dct:source :qyewj ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ] ;
     skos:altLabel "SJI"@nl ;
     skos:broader :y4yex ;
     skos:definition "verwachte invoeding bij gestandaardiseerde condities en op basis van een genormaliseerd jaar"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "standaardjaarinvoeding"@nl ;
-    skos:scopeNote "De regelgeving spreekt van invoeding op een aansluiting maar in de praktijk betreft dit de invoeding op een allocatiepunt bij een aansluiting of netgebied."@nl ;
+    skos:scopeNote "De regelgeving spreekt van invoeding op een aansluiting maar in de praktijk betreft dit de invoeding op een allocatiepunt bij een aansluiting of systeemgebied."@nl ;
     adms:status status:valid .
 
 :ksh8h a skos:Concept ;
@@ -228,10 +258,13 @@
     adms:status status:submitted .
 
 :mkiqp a skos:Concept ;
-    dct:source :6cpic ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energiewet, artikel 1.1"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.1&z=2026-07-01&g=2026-07-01> ] ;
     skos:altLabel "BRP"@nl ;
     skos:broader :hc9px ;
-    skos:definition "natuurlijk persoon of rechtspersoon die verantwoordelijk is voor de onbalans die hij, of degene die hij vertegenwoordigt, veroorzaakt in het energienet en die door de netbeheerder als balancerinsverantwoordelijke is toegelaten"@nl ;
+    skos:definition "natuurlijk persoon of rechtspersoon die verantwoordelijk is voor de onbalans die hij, of degene die hij vertegenwoordigt, veroorzaakt in het energienet en die door de systeembeheerder als balancerinsverantwoordelijke is toegelaten"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "balanceringsverantwoordelijke"@nl ;
     adms:status status:valid .
@@ -245,7 +278,7 @@
 
 :nkmyz a skos:Concept ;
     skos:broader :zjfey ;
-    skos:definition "bieding redispatch zonder verzoek van de netbeheerder"@nl ;
+    skos:definition "bieding redispatch zonder verzoek van de systeembeheerder"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "vrije bieding redispatch"@nl ;
     adms:status status:submitted .
@@ -258,7 +291,7 @@
     adms:status status:submitted .
 
 :rehzn a skos:Concept ;
-    dct:source :xsjys ;
+    dct:source :2mqeq ;
     skos:broader :gtj7b ;
     skos:definition "installatie voor het verbruiken van energie"@nl ;
     skos:inScheme <> ;
@@ -266,35 +299,50 @@
     adms:status status:valid .
 
 :tz4pf a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Systeemcode elektriciteit 2026, artikel 7.5"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052336&hoofdstuk=7&paragraaf=7.1&artikel=7.5&z=2026-10-01&g=2026-10-01> ] ;
     skos:altLabel "reststroom"@nl ;
     skos:broader :s9htw ;
-    skos:definition "transportrecht dat de netbeheerder kort voor gebruik vrijgeeft"@nl ;
+    skos:definition "transportrecht dat de systeembeheerder kort voor gebruik vrijgeeft"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "volledig variabel transportrecht"@nl ;
-    adms:status status:submitted ;
-    foaf:page :xsjys .
+    adms:status status:submitted .
 
 :win7s a skos:Concept ;
-    dct:source :ma2mm,
-        :rbf76 ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energiewet, artikel 1.3"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.3&z=2026-07-01&g=2026-07-01> ] ;
     skos:altLabel "GVB"@nl ;
     skos:broader :gnhiy ;
-    skos:definition "grote aansluiting, een aansluiting op een gesloten distributiesysteem, of een aansluiting van een afnemer zoals bedoeld in <a href=\"https://wetten.overheid.nl/jci1.3:c:BWBR0009755&hoofdstuk=1&paragraaf=1&artikel=1&z=2022-10-01&g=2022-10-01\">artikel 1, tweede of derde lid, van de Elektriciteitswet 1998</a>"@nl ;
-    skos:editorialNote "In aanvulling op de definities in de begrippencodes, wordt ook een aansluiting op een gesloten distributiesysteem beschouwd als grootverbruikaansluiting."@nl ;
+    skos:definition "grote aansluiting, of een kleine aansluiting die wettelijk wordt beschouwd als een grote aansluiting"@nl ;
+    skos:editorialNote "Het beschouwen van een kleine aansluiting als groot bewerkstelligt dat de aanvullende bescherming voor aangeslotenen met een kleine aansluiting niet van toepassing is en aangeslotenen hun elektriciteit of gas mogen kopen bij leveranciers zonder vergunning."@nl ;
     skos:inScheme <> ;
     skos:prefLabel "grootverbruikaansluiting"@nl ;
     adms:status status:valid .
 
 :x8xgk a skos:Concept ;
-    dct:source :qyewj ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ],
+        [
+        a foaf:Document ;
+        dct:title "Begrippencode gas TSB en DSB"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052329&z=2026-02-21&g=2026-02-21> ] ;
     skos:broader :fqqa7 ;
-    skos:definition "door aangeslotene gevraagde en door de netbeheerder ter beschikking gestelde hoeveelheid energie per tijdseenheid die via het overdrachtspunt van een aansluiting of netkoppeling kan worden uitgewisseld"@nl ;
+    skos:definition "door aangeslotene gevraagde en door de systeembeheerder ter beschikking gestelde hoeveelheid energie per tijdseenheid die via het overdrachtspunt van een aansluiting of systeemkoppeling kan worden uitgewisseld"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "aansluitcapaciteit"@nl ;
     adms:status status:valid .
 
 :ykaas a skos:Concept ;
-    dct:source :6cpic ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energiewet, artikel 1.4"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.4&z=2026-07-01&g=2026-07-01> ] ;
     skos:broader :gnhiy ;
     skos:definition "aansluiting waarbij meerdere onroerende zaken voor de toepassing van de aansluiting worden beschouwd als één onroerende zaak"@nl ;
     skos:hiddenLabel "cable pooling"@nl ;
@@ -303,16 +351,26 @@
     adms:status status:submitted .
 
 :zqagh a skos:Concept ;
-    dct:source :ma2mm,
-        :rbf76 ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ],
+        [
+        a foaf:Document ;
+        dct:title "Begrippencode gas TSB en DSB"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052329&z=2026-02-21&g=2026-02-21> ] ;
+    skos:altLabel "netgebied"@nl ;
     skos:broader :gnhiy ;
-    skos:definition "aaneengesloten en samenhangend deel van een energienet van één netbeheerder, waarbinnen de processen allocatie en reconciliatie plaatsvinden"@nl ;
+    skos:definition "aaneengesloten en samenhangend deel van een systeem van één systeembeheerder, waarbinnen de processen allocatie en reconciliatie plaatsvinden"@nl ;
     skos:inScheme <> ;
-    skos:prefLabel "netgebied"@nl ;
+    skos:prefLabel "systeemgebied"@nl ;
     adms:status status:valid .
 
 :6hz4b a skos:Concept ;
-    dct:source :qyewj ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ] ;
     skos:broader :tibcm ;
     skos:definition "uren van de dag waarvoor, in geval van een meetinrichting met dubbel telwerk, de met het energienet uitgewisselde energie wordt geregistreerd door het laagtelwerk"@nl ;
     skos:inScheme <> ;
@@ -320,10 +378,13 @@
     adms:status status:valid .
 
 :apcsk a skos:Concept ;
-    dct:source :qyewj ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ] ;
     skos:altLabel "CSP"@nl ;
     skos:broader :hc9px ;
-    skos:definition "partij die congestiebeheersdiensten levert aan een netbeheerder"@nl ;
+    skos:definition "partij die congestiebeheersdiensten levert aan een systeembeheerder"@nl ;
     skos:hiddenLabel "congestiemanagementdienstverlener"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "congestiebeheersdienstverlener"@nl ;
@@ -331,9 +392,12 @@
     adms:status status:valid .
 
 :bp9rr a skos:Concept ;
-    dct:source :qyewj ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ] ;
     skos:broader :zh4p4 ;
-    skos:definition "maximale capaciteit die op een aansluiting, groep van aansluitingen of netkoppeling mag worden gebruikt"@nl ;
+    skos:definition "maximale capaciteit die op een aansluiting, groep van aansluitingen of systeemkoppeling mag worden gebruikt"@nl ;
     skos:hiddenLabel "GTV"@nl,
         "gecontracteerd transportvermogen"@nl ;
     skos:inScheme <> ;
@@ -341,8 +405,10 @@
     adms:status status:valid .
 
 :bwjrm a skos:Concept ;
-    dc:source [ dct:title "Energiedrager" ;
-            foaf:page <https://www.cbs.nl/nl-nl/onze-diensten/methoden/begrippen/energiedrager> ] ;
+    dc:source [
+        a foaf:Document ;
+        dct:title "Energiedrager"@nl ;
+        foaf:page <https://www.cbs.nl/nl-nl/onze-diensten/methoden/begrippen/energiedrager> ] ;
     skos:altLabel "productsoort"@nl ;
     skos:broader :tibcm ;
     skos:definition "medium dat bruikbare energie bevat"@nl ;
@@ -354,7 +420,10 @@
     adms:status status:valid .
 
 :cq27t a skos:Concept ;
-    dct:source :6cpic ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energiewet, artikel 1.1"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.1&z=2026-07-01&g=2026-07-01> ] ;
     skos:broader :gnhiy ;
     skos:definition "aansluiting met een doorlaatwaarde groter dan 3 x 80 Ampère voor elektriciteit of 40 m3(n) per uur voor gas"@nl ;
     skos:inScheme <> ;
@@ -364,13 +433,16 @@
 
 :fkhn8 a skos:Concept ;
     skos:broader :4nwzw ;
-    skos:definition "afspraak om op verzoek van de netbeheerder biedingen redispatch te doen"@nl ;
+    skos:definition "afspraak om op verzoek van de systeembeheerder biedingen redispatch te doen"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "contract voor redispatchcapaciteit"@nl ;
     adms:status status:submitted .
 
 :fprn3 a skos:Concept ;
-    dct:source :qyewj ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ] ;
     skos:broader :tc4xn ;
     skos:hiddenLabel "laagtelwerk"@nl ;
     skos:definition "telwerk van een meetinrichting met twee of meer telwerken dat gebruikt wordt of kan worden voor de bepaling van de met het energienet uitgewisselde energie tijdens laaguren"@nl ;
@@ -379,8 +451,7 @@
     adms:status status:valid .
 
 :kqpi3 a skos:Concept ;
-    dct:source :kweqa,
-        :wmqnb ;
+    dct:source :wqe42 ;
     skos:broader :gtj7b ;
     skos:definition "installatie voor het produceren van energie"@nl ;
     skos:inScheme <> ;
@@ -388,18 +459,18 @@
     adms:status status:valid .
 
 :masrd a skos:Concept ;
-    dct:source :ma2mm,
-        :rbf76 ;
     skos:altLabel "KVB"@nl ;
     skos:broader :gnhiy ;
-    skos:definition "kleine aansluiting, niet zijnde een aansluiting op een gesloten distributiesysteem of een aansluiting van een afnemer zoals bedoeld in <a href=\"https://wetten.overheid.nl/jci1.3:c:BWBR0009755&hoofdstuk=1&paragraaf=1&artikel=1&z=2022-10-01&g=2022-10-01\">artikel 1, tweede of derde lid, van de Elektriciteitswet 1998</a>"@nl ;
-    skos:editorialNote "In aanvulling op de definities in de begrippencodes, wordt ook een aansluiting op een gesloten distributiesysteem niet beschouwd als kleinverbruikaansluiting."@nl ;
+    skos:definition "kleine aansluiting die niet wettelijk wordt beschouwd als een grote aansluiting"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "kleinverbruikaansluiting"@nl ;
     adms:status status:valid .
 
 :pp2se a skos:Concept ;
-    dct:source :6cpic ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energiewet, artikel 1.1"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.1&z=2026-07-01&g=2026-07-01> ] ;
     skos:broader :gnhiy ;
     skos:definition "aansluiting met een doorlaatwaarde kleiner dan of gelijk aan 3 x 80 Ampère voor elektriciteit of 40 m3(n) per uur voor gas"@nl ;
     skos:inScheme <> ;
@@ -415,7 +486,6 @@
     adms:status status:submitted .
 
 :rnny7 a skos:Concept ;
-    dct:source :rbf76 ;
     skos:broader :877a7 ;
     skos:definition "meetinrichting bij een kleinverbruikaansluiting"@nl ;
     skos:inScheme <> ;
@@ -423,7 +493,10 @@
     adms:status status:valid .
 
 :tc4xn a skos:Concept ;
-    dct:source :qyewj ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ] ;
     skos:broader :877a7 ;
     skos:definition "samenstel van cijferrollen dan wel een dataregister waarin de totale hoeveelheid uitgewisselde energie wordt vastgelegd"@nl ;
     skos:inScheme <> ;
@@ -431,7 +504,6 @@
     adms:status status:valid .
 
 :wmkrz a skos:Concept ;
-    dct:source :xsjys ;
     skos:broader :gtj7b ;
     skos:definition "installatie voor het opslaan van energie"@nl ;
     skos:inScheme <> ;
@@ -455,7 +527,10 @@
     adms:status status:valid .
 
 :877a7 a skos:Concept ;
-    dct:source :6cpic ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energiewet, artikel 1.1"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.1&z=2026-07-01&g=2026-07-01> ] ;
     skos:broader :gnhiy ;
     skos:definition "instrument of samenstel van instrumenten met een meetfunctie dat ten minste de invoeding, onttrekking of het verbruik van elektriciteit of gas meet, met uitzondering van hulpmiddelen die de meetfunctie ondersteunen en die onderdeel zijn van een aansluiting"@nl ;
     skos:hiddenLabel "meter"@nl ;
@@ -489,12 +564,15 @@
     adms:status status:valid .
 
 :zh4p4 a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Systeemcode elektriciteit 2026, paragraaf 7.1"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052336&hoofdstuk=7&paragraaf=7.1&z=2026-10-01&g=2026-10-01> ];
     skos:broader :gnhiy ;
     skos:definition "recht van een aangeslotene om energie te transporteren over het energienet"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "transportrecht"@nl ;
-    adms:status status:submitted ;
-    foaf:page :xsjys .
+    adms:status status:submitted .
 
 :zr8ka a skos:Concept ;
     dct:source :wqe42 ;
@@ -512,7 +590,10 @@
     adms:status status:submitted .
 
 :zjfey a skos:Concept ;
-    dct:source :xsjys ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Systeemcode elektriciteit 2026, bijlage 7"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052336&bijlage=7&z=2026-10-01&g=2026-10-01> ];
     skos:broader :39t96 ;
     skos:definition "aanbod om op een aansluiting op te regelen of af te regelen ten opzichte van een prognose voor die aansluiting"@nl ;
     skos:inScheme <> ;
@@ -528,21 +609,38 @@
     adms:status status:valid .
 
 :fqqa7 a skos:Concept ;
-    dct:source :6cpic ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energiewet, artikel 1.1"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.1&z=2026-07-01&g=2026-07-01> ] ;
     skos:altLabel "aansluitpunt"@nl ;
     skos:broader :gnhiy ;
-    skos:definition "overeengekomen grens waarop de verantwoordelijkheid overgaat van het energienet van de netbeheerder naar de installatie van de aangeslotene, naar een directe lijn of naar een ander energienet"@nl ;
-    skos:editorialNote "Ten opzichte van de regelgeving, waarin het overdrachtspunt als een ‘fysiek punt’ wordt opgevat, biedt dit begrippenkader een preciezere definitie: een overeengekomen grens voor een eenduidige verantwoordelijkheidsverdeling, los van de fysieke realisatie."@nl ;
+    skos:definition "overeengekomen grens waarop de verantwoordelijkheid overgaat van een energienet van de netbeheerder naar een installatie van de aangeslotene, naar een directe lijn of naar een ander energienet"@nl ;
+    skos:editorialNote "Ten opzichte van de regelgeving, waarin het overdrachtspunt als een 'fysiek punt' wordt opgevat, biedt dit begrippenkader een preciezere definitie: een overeengekomen grens voor een eenduidige verantwoordelijkheidsverdeling, los van de fysieke realisatie."@nl ;
     skos:inScheme <> ;
     skos:prefLabel "overdrachtspunt"@nl ;
     adms:status status:valid .
 
-:x6zcz a skos:Concept ;
-    dct:source :kweqa,
-        :wmqnb ;
-    skos:altLabel "NB"@nl ;
+:ct9tc a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energiewet, artikel 1.1"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.1&z=2026-07-01&g=2026-07-01> ] ;
     skos:broader :hc9px ;
-    skos:definition "vennootschap die op grond van de wet is aangewezen voor het beheer van een of meer energienetten, niet zijnde gesloten distributiesystemen"@nl ;
+    skos:definition "beheerder van een systeem"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "systeembeheerder"@nl ;
+    adms:status status:submitted .
+
+:x6zcz a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energiewet, artikel 1.1"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.1&z=2026-07-01&g=2026-07-01> ] ;
+    skos:altLabel "transmissie- of distributiesysteembeheerder"@nl,
+        "NB"@nl ;
+    skos:broader :ct9tc ;
+    skos:definition "beheerder van een energienet"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "netbeheerder"@nl ;
     adms:status status:valid .
@@ -562,8 +660,14 @@
     adms:status status:submitted .
 
 :z37a3 a skos:Concept ;
-    dct:source :9e4d3,
-        :933hn ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Tarievencode elektriciteit 2026, artikel 2.11"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052321&hoofdstuk=2&paragraaf=2.3&artikel=2.11&z=2026-07-09&g=2026-07-09> ],
+    [
+        a foaf:Document ;
+        dct:title "Tarievencode gas TSB en DSB, artikel 2.8"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052341&hoofdstuk=2&paragraaf=2.2&artikel=2.8&z=2026-05-28&g=2026-05-28> ] ;
     skos:altLabel "PAV"@nl ;
     skos:broader :jn6a3 ;
     skos:definition "tarief dat in rekening wordt gebracht voor de instandhouding van een aansluiting"@nl ;
@@ -572,8 +676,14 @@
     adms:status status:submitted .
 
 :jraj2 a skos:Concept ;
-    dct:source :9e4d3,
-        :933hn ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Tarievencode elektriciteit 2026, artikel 3.2"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052321&hoofdstuk=3&paragraaf=3.2&artikel=3.2&z=2026-07-09&g=2026-07-09> ],
+        [
+        a foaf:Document ;
+        dct:title "Tarievencode gas TSB en DSB, artikel 2.20"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052341&hoofdstuk=2&paragraaf=2.3&artikel=2.20&z=2026-05-28&g=2026-05-28> ] ;
     skos:altLabel "TAVT"@nl ;
     skos:broader :jn6a3 ;
     skos:definition "tarief dat per vaste tijdseenheid in rekening wordt gebracht ter dekking van de transportafhankelijke kosten van de transportdienst"@nl ;
@@ -582,8 +692,14 @@
     adms:status status:submitted .
 
 :jm8kj a skos:Concept ;
-    dct:source :9e4d3,
-        :933hn ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Tarievencode elektriciteit 2026, artikel 3.2"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052321&hoofdstuk=3&paragraaf=3.2&artikel=3.2&z=2026-07-09&g=2026-07-09> ],
+        [
+        a foaf:Document ;
+        dct:title "Tarievencode gas TSB en DSB, artikel 2.20"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052341&hoofdstuk=2&paragraaf=2.3&artikel=2.20&z=2026-05-28&g=2026-05-28> ] ;
     skos:altLabel "TOVT"@nl ;
     skos:broader :jn6a3 ;
     skos:definition "tarief dat per vaste tijdseenheid in rekening wordt gebracht ter dekking van de transportonafhankelijke kosten van de transportdienst"@nl ;

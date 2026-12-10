@@ -58,18 +58,35 @@
 
 ### Einde NBility ###
 
-:w9pqm a skos:Concept ;
-    dct:source :2i83j,
-        :kweqa,
-        :wmqnb ;
+:b3qm4 a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energiewet, artikel 1.1"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.1&z=2026-07-01&g=2026-07-01> ] ;
     skos:broader :a4ejc ;
+    skos:definition "stelsel van leidingen en daarmee verbonden voorzieningen voor het transport, de opslag of de overslag van een energiedrager dat als natuurlijk monopolie of niet doelmatig te dupliceren infrastructuur van publiek belang is voor gelijke toegang van partijen"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "systeem"@nl ;
+    adms:status status:submitted .
+
+:w9pqm a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energiewet, artikel 1.1"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.1&z=2026-07-01&g=2026-07-01> ] ;
+    skos:altLabel "net"@nl,
+        "transmissie- of distributiesysteem"@nl ;
+    skos:broader :b3qm4 ;
     skos:definition "stelsel van leidingen en daarmee verbonden hulpmiddelen ten behoeve van transport van energie"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "energienet"@nl ;
     adms:status status:valid .
 
 :2whwi a skos:Concept ;
-    dct:source :qyewj ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ] ;
     skos:broader :dwk8c ;
     skos:definition "maximale capaciteit die een energienet aankan, met inachtneming van de van toepassing zijnde netontwerpcriteria en operationele veiligheidsgrenzen"@nl ;
     skos:inScheme <> ;
@@ -78,7 +95,10 @@
     adms:status status:valid .
 
 :7bs28 a skos:Concept ;
-    dct:source :qyewj ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ] ;
     skos:broader :dwk8c ;
     skos:definition "transportcapaciteit nodig om transportovereenkomsten uit te voeren"@nl ;
     skos:editorialNote "De definitie uit de Begrippencode elektriciteit is verfijnd om nieuwe transportverzoeken van reeds gecontracteerde aangeslotenen uit te sluiten. Dit is in lijn met de Handleiding congestierapporten (ACM, 2023)."@nl ;
@@ -90,7 +110,10 @@
     adms:status status:valid .
 
 :7n44w a skos:Concept ;
-    dct:source :qyewj ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ] ;
     skos:broader :dwk8c ;
     skos:definition "transportcapaciteit nodig om transportverzoeken uit te voeren"@nl ;
     skos:editorialNote "De definitie uit de Begrippencode elektriciteit is verfijnd om de vraag naar transport waar reeds een transportovereenkomst voor bestaat uit te sluiten en om de suggestie weg te nemen dat de waarden niet optelbaar zijn. Dit is in lijn met de Handleiding congestierapporten (ACM, 2023)."@nl ;
@@ -101,7 +124,10 @@
     adms:status status:valid .
 
 :bma66 a skos:Concept ;
-    dct:source :qyewj ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ] ;
     skos:broader :dwk8c ;
     skos:definition "transportcapaciteit die door toepassing van regelmiddelen kan worden benut om overschrijding van de aanwezige transportcapaciteit te voorkomen"@nl ;
     skos:inScheme <> ;
@@ -152,13 +178,14 @@
     adms:status status:valid .
 
 :xzkx7 a skos:Concept ;
-    dct:source :kweqa,
-        :wmqnb ;
-    skos:altLabel "GDS"@nl ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energiewet, artikel 1.1"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.1&z=2026-07-01&g=2026-07-01> ] ;
     skos:broader :w9pqm ;
-    skos:definition "energienet waarvoor ontheffing is verleend om het beheer toe te staan aan een andere partij dan de netbeheerder"@nl ;
+    skos:definition "systeem waarvoor ontheffing is verleend om het beheer toe te staan aan een andere partij dan de netbeheerder"@nl ;
     skos:inScheme <> ;
-    skos:prefLabel "gesloten distributiesysteem"@nl ;
+    skos:prefLabel "gesloten systeem"@nl ;
     adms:status status:valid .
 
 :dwk8c a skos:Concept ;
@@ -199,7 +226,10 @@
     adms:status status:submitted .
 
 :w8e9z a skos:Concept ;
-    dct:source :qyewj ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ] ;
     skos:altLabel "netvlak"@nl ;
     skos:broader :a4ejc ;
     skos:definition "laag van een energienet die wordt onderscheiden naar de transport- en aansluitmogelijkheden die zij biedt"@nl ;
@@ -208,6 +238,10 @@
     adms:status status:submitted .
 
 :esdhd a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Tarievencode elektriciteit 2026, artikel 3.2, lid 5"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052321&hoofdstuk=3&paragraaf=3.2&artikel=3.2&z=2026-07-09&g=2026-07-09> ] ;
     skos:altLabel "EHS"@nl ;
     skos:broader :w8e9z ;
     skos:definition "systeemvlak voor elektriciteit dat in beginsel netdelen met een spanning vanaf 220 kV omvat, met inbegrip van de transformatoren naar het systeemvlak hoogspanning"@nl ;
@@ -216,6 +250,10 @@
     adms:status status:submitted .
 
 :p8zjw a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "artikel 3.2, lid 5 van de Tarievencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052321&hoofdstuk=3&paragraaf=3.2&artikel=3.2&z=2026-07-09&g=2026-07-09> ] ;
     skos:altLabel "HS"@nl ;
     skos:broader :w8e9z ;
     skos:definition "systeemvlak voor elektriciteit dat in beginsel netdelen met een spanning van 110 kV tot 220 kV omvat"@nl ;
@@ -224,6 +262,10 @@
     adms:status status:submitted .
 
 :irw4s a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Tarievencode elektriciteit 2026, artikel 3.2, lid 5"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052321&hoofdstuk=3&paragraaf=3.2&artikel=3.2&z=2026-07-09&g=2026-07-09> ] ;
     skos:altLabel "TS"@nl ;
     skos:broader :w8e9z ;
     skos:definition "systeemvlak voor elektriciteit dat in beginsel netdelen met een spanning van 25 kV tot 110 kV omvat, met inbegrip van de transformatoren tussen het systeemvlak hoogspanning en het systeemvlak tussenspanning"@nl ;
@@ -232,6 +274,10 @@
     adms:status status:submitted .
 
 :feztm a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Tarievencode elektriciteit 2026, artikel 3.2, lid 5"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052321&hoofdstuk=3&paragraaf=3.2&artikel=3.2&z=2026-07-09&g=2026-07-09> ] ;
     skos:altLabel "trafo HS+TS/MS"@nl ;
     skos:broader :w8e9z ;
     skos:definition "systeemvlak voor elektriciteit dat de transformatietrap tussen het systeemvlak hoogspanning of tussenspanning en het systeemvlak middenspanning omvat"@nl ;
@@ -240,6 +286,10 @@
     adms:status status:submitted .
 
 :mrhy7 a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Tarievencode elektriciteit 2026, artikel 3.2, lid 5"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052321&hoofdstuk=3&paragraaf=3.2&artikel=3.2&z=2026-07-09&g=2026-07-09> ] ;
     skos:altLabel "MS"@nl ;
     skos:broader :w8e9z ;
     skos:definition "systeemvlak voor elektriciteit dat in beginsel netdelen met een spanning boven 1 kV tot 25 kV omvat"@nl ;
@@ -248,6 +298,10 @@
     adms:status status:submitted .
 
 :wdx6w a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Tarievencode elektriciteit 2026, artikel 3.2, lid 5"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052321&hoofdstuk=3&paragraaf=3.2&artikel=3.2&z=2026-07-09&g=2026-07-09> ] ;
     skos:altLabel "trafo MS/LS"@nl ;
     skos:broader :w8e9z ;
     skos:definition "systeemvlak voor elektriciteit dat de transformatietrap tussen het systeemvlak middenspanning en het systeemvlak laagspanning omvat"@nl ;
@@ -256,9 +310,13 @@
     adms:status status:submitted .
 
 :qi8ja a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Tarievencode elektriciteit 2026, artikel 3.2, lid 5"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052321&hoofdstuk=3&paragraaf=3.2&artikel=3.2&z=2026-07-09&g=2026-07-09> ] ;
     skos:altLabel "LS"@nl ;
     skos:broader :w8e9z ;
-    skos:definition "systeemvlak voor elektriciteit dat in beginsel netdelen met een spanning tot en met 1 kV omvat in geval van wisselspanning en 1,5 kV in geval van gelijkspanning"@nl ;
+    skos:definition "systeemvlak voor elektriciteit dat in beginsel netdelen met een spanning tot en met 1 kV bij wisselspanning en tot en met 1,5 kV bij gelijkspanning omvat"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "systeemvlak laagspanning"@nl ;
     adms:status status:submitted .
@@ -271,7 +329,10 @@
     adms:status status:superseded .
 
 :anskq a skos:Concept ;
-    dct:source :tm373 ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode gas TSB en DSB"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052329&z=2026-02-21&g=2026-02-21> ] ;
     skos:altLabel "EHD"@nl ;
     skos:broader :w8e9z ;
     skos:definition "systeemvlak voor gas dat in beginsel netdelen met een overdruk van meer dan 8 bar omvat"@nl ;
@@ -280,7 +341,10 @@
     adms:status status:submitted .
 
 :9p2c3 a skos:Concept ;
-    dct:source :tm373 ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode gas TSB en DSB"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052329&z=2026-02-21&g=2026-02-21> ] ;
     skos:altLabel "HD"@nl ;
     skos:broader :w8e9z ;
     skos:definition "systeemvlak voor gas dat in beginsel netdelen met een overdruk van meer dan 200 mbar tot en met 8 bar omvat"@nl ;
@@ -289,7 +353,10 @@
     adms:status status:submitted .
 
 :f3ssk a skos:Concept ;
-    dct:source :tm373 ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode gas TSB en DSB"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052329&z=2026-02-21&g=2026-02-21> ] ;
     skos:altLabel "LD"@nl ;
     skos:broader :w8e9z ;
     skos:definition "systeemvlak voor gas dat in beginsel netdelen met een overdruk tot en met 200 mbar omvat"@nl ;

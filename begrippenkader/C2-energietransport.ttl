@@ -18,7 +18,10 @@
 ### Einde NBility ###
 
 :jwdiz a skos:Concept ;
-    dct:source :6cpic ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energiewet, artikel 1.1"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.1&z=2026-07-01&g=2026-07-01> ] ;
     skos:broader :bpm8z ;
     skos:definition "energietransport op regionaal of lokaal niveau"@nl ;
     skos:inScheme <> ;
@@ -26,10 +29,12 @@
     adms:status status:submitted .
 
 :ra9pp a skos:Concept ;
-    dct:source :6cpic ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energiewet, artikel 1.1"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.1&z=2026-07-01&g=2026-07-01> ] ;
     skos:broader :bpm8z ;
     skos:definition "energietransport op nationaal of internationaal niveau"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "transmissie"@nl ;
     adms:status status:submitted .
-

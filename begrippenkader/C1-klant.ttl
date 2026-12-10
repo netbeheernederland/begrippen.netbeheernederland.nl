@@ -68,7 +68,10 @@
 ### Einde NBility ###
 
 :9ayny a skos:Concept ;
-    dct:source :xsjys ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "paragraaf 3.3.4 van de Energiewet"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=3&afdeling=3.3&paragraaf=3.3.4&z=2026-07-01&g=2026-07-01> ] ;
     skos:broader :st3fm ;
     skos:definition "aanvraag voor het beschikbaar stellen van capaciteit voor het transport van energie"@nl ;
     skos:inScheme <> ;
@@ -84,7 +87,10 @@
     adms:status status:submitted .
 
 :erdf4 a skos:Concept ;
-    dct:source :xsjys ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "bijlage 6 van de Systeemcode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052336&bijlage=6&z=2026-10-01&g=2026-10-01> ] ;
     skos:altLabel "CSC"@nl ;
     skos:broader :4nwzw ;
     skos:definition "afspraak om op verzoek van de netbeheerder de energie-uitwisseling op een aansluiting tijdelijk boven of beneden een bepaalde grens te houden, ten behoeve van congestiebeheersing"@nl ;
@@ -111,7 +117,10 @@
     adms:status status:submitted .
 
 :dj9xa a skos:Concept ;
-    dct:source :6cpic ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "artikel 1.1 van de Energiewet"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.1&z=2026-07-01&g=2026-07-01> ] ;
     skos:broader :4nwzw ;
     skos:definition "afspraak tussen een aangeslotene en een netbeheerder betreffende het transport van energie over het energienet van die netbeheerder"@nl ;
     skos:inScheme <> ;
@@ -119,7 +128,10 @@
     adms:status status:submitted .
 
 :4r9bn a skos:Concept ;
-    dct:source :qyewj ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ] ;
     skos:broader :dj9xa ;
     skos:definition "transportovereenkomst met twee of meer aangeslotenen gezamenlijk, met betrekking tot twee of meer aansluitingen"@nl ;
     skos:inScheme <> ;

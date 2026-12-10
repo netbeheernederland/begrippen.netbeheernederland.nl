@@ -135,70 +135,82 @@ class ContentLinker:
         self._compile_patterns(lookup_index)
 
     def _compile_patterns(self, lookup: Dict[str, dict]):
+        seen_terms = set()
+
+        # 1. Eerst prefLabels (voorrang bij dubbele termen)
         for _, data in lookup.items():
-            term = data['label']
-            if not term.strip(): continue
+            url = f"/doc/{data['reference']}"
+            self._add_term_pattern(data["label"], url, seen_terms)
 
-            doc = self.nlp(term)
-            pattern = []
-            
-            for token in doc:
-                if not token.text.strip(): continue # Skip lege tokens
-                
-                # Eenvoudige patroon generatie
-                p_opt = {"LOWER": token.text.lower()}
-                if token.pos_ == 'NOUN':
-                    try:
-                        forms = {token.text.lower(), pluralize(token.text).lower()}
-                        p_opt = {"LOWER": {"IN": list(forms)}}
-                    except: pass
-                elif token.pos_ == 'ADJ':
-                    try:
-                        forms = {token.text.lower(), attributive(token.text).lower()}
-                        p_opt = {"LOWER": {"IN": list(forms)}}
-                    except: pass
-                
-                pattern.append(p_opt)
+        # 2. Daarna altLabels
+        for _, data in lookup.items():
+            url = f"/doc/{data['reference']}"
+            for alt in data.get("alt_labels", []):
+                self._add_term_pattern(alt, url, seen_terms)
 
-            if pattern:
-                self.matcher.add(term, [pattern])
-                self.url_map[term] = f"/doc/{data['reference']}"
+    def _add_term_pattern(self, term: str, url: str, seen_terms: set):
+        term = term.strip()
+        if not term or term.lower() in seen_terms:
+            return
 
-    def process(self, text: str, current_page_title: str = "") -> str:
+        doc = self.nlp(term)
+        pattern = []
+
+        for token in doc:
+            if not token.text.strip():
+                continue
+
+            # Korte hoofdletterafkortingen (HS, LS, TS, etc.) exact matchen en niet verbuigen
+            if token.text.isupper() and len(token.text) <= 4:
+                pattern.append({"TEXT": token.text})
+                continue
+
+            p_opt = {"LOWER": token.text.lower()}
+            if token.pos_ == 'NOUN':
+                try:
+                    forms = {token.text.lower(), pluralize(token.text).lower()}
+                    p_opt = {"LOWER": {"IN": list(forms)}}
+                except: pass
+            elif token.pos_ == 'ADJ':
+                try:
+                    forms = {token.text.lower(), attributive(token.text).lower()}
+                    p_opt = {"LOWER": {"IN": list(forms)}}
+                except: pass
+
+            pattern.append(p_opt)
+
+        if pattern:
+            seen_terms.add(term.lower())
+            self.matcher.add(term, [pattern])
+            self.url_map[term] = url
+
+    def process(self, text: str, current_url: str = "") -> str:
         if not text: return text
-        
+
         doc = self.nlp(text)
         matches = self.matcher(doc)
-        
-        # Sorteer: eerst vroegste start, daarna langste match
         matches.sort(key=lambda x: (x[1], -(x[2] - x[1])))
-        
+
         parts = []
-        last_idx = 0 # Karakterindex
-        
+        last_idx = 0
+
         for match_id, start, end in matches:
             span = doc[start:end]
-            
-            if span.start_char < last_idx: continue # Overlap
-            
-            # Checks: lege tekst of zelf-referentie
+
+            if span.start_char < last_idx: continue
             if not span.text.strip(): continue
-            if span.text.strip().lower() == current_page_title.strip().lower(): continue
-            
+
             term = self.nlp.vocab.strings[match_id]
             url = self.url_map.get(term)
-            
-            # Voeg tekst voor de match toe
+
+            # Voorkom zelf-referenties (voor prefLabel, altLabel én verbuigingen)
+            if not url or url == current_url:
+                continue
+
             parts.append(text[last_idx:span.start_char])
-            
-            # Voeg link toe
-            if url:
-                parts.append(f'<a href="{{{{ \'{url}\' | relative_url }}}}" class="auto-link">{span.text}</a>')
-            else:
-                parts.append(span.text)
-                
+            parts.append(f'<a href="{{{{ \'{url}\' | relative_url }}}}" class="auto-link">{span.text}</a>')
             last_idx = span.end_char
-            
+
         parts.append(text[last_idx:])
         return "".join(parts)
 
@@ -248,9 +260,8 @@ def build_index(graph: Graph) -> Dict[str, dict]:
     index = {}
     for concept in graph.subjects(RDF.type, NS["skos"].Concept):
         if not isinstance(concept, URIRef): continue
-        
+
         uri = str(concept)
-        # Robuuste reference extractie (ook bij trailing slashes)
         try:
             ref = split_uri(uri)[1] or uri.strip('/').split('/')[-1]
         except:
@@ -258,14 +269,20 @@ def build_index(graph: Graph) -> Dict[str, dict]:
 
         label_val = graph.value(concept, NS["skos"].prefLabel)
         label = str(label_val) if label_val else ref
-        
-        # FILTER: Sla begrippen zonder tekst over (voorkomt lege matches)
+
         if not ref or not label or not label.strip():
             continue
+
+        alt_labels = [
+            str(a).strip()
+            for a in graph.objects(concept, NS["skos"].altLabel)
+            if str(a).strip()
+        ]
 
         index[uri] = {
             "reference": ref,
             "label": label.strip(),
+            "alt_labels": alt_labels,
             "slug": slugify(label)
         }
     return index
@@ -307,10 +324,10 @@ def process_concept(graph: Graph, concept: URIRef, lookup: dict, linker: Content
         # Autolink tekstvelden indien nodig
         if config.auto_link and value:
             if isinstance(value, list):
-                value = [linker.process(item, meta["label"]) for item in value]
+                value = [linker.process(item, data["permalink"]) for item in value]
             elif isinstance(value, str):
-                value = linker.process(value, meta["label"])
-                
+                value = linker.process(value, data["permalink"])
+
         data[field_key] = value
 
     # Breadcrumb helper

@@ -3,50 +3,14 @@
 @prefix dct: <http://purl.org/dc/terms/> .
 @prefix foaf: <http://xmlns.com/foaf/0.1/> .
 
-:ma2mm a foaf:Document ;
-    dct:title "Begrippencode gas"@nl ;
-    foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0037923> .
-
-:tm373 a foaf:Document ;
-    dct:title "Begrippencode gas TSB en DSB"@nl ;
-    foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052329> .
-
-:rbf76 a foaf:Document ;
-    dct:title "Begrippencode elektriciteit"@nl ;
-    foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0037938> .
-
-:qyewj a foaf:Document ;
-    dct:title "Begrippencode elektriciteit 2026"@nl ;
-    foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320> .
-
-:kweqa a foaf:Document ;
-    dct:title "Elektriciteitswet 1998"@nl ;
-    foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0009755> .
-
-:6cpic a foaf:Document ;
-    dct:title "Energiewet"@nl ;
-    foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714> .
-
-:wmqnb a foaf:Document ;
-    dct:title "Gaswet"@nl ;
-    foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0011440> .
-
 :2i83j a foaf:Document ;
     dct:title "NBility"@nl ;
     foaf:page <https://nbility-model.github.io> .
 
-:xsjys a foaf:Document ;
-    dct:title "Netcode elektriciteit"@nl ;
-    foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0037940> .
-
-:9e4d3 a foaf:Document ;
-    dct:title "Tarievencode elektriciteit 2026"@nl ;
-    foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052321> .
-
-:933hn a foaf:Document ;
-    dct:title "Tarievencode gas TSB en DSB"@nl ;
-    foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052341> .
-
 :wqe42 a foaf:Document ;
     dct:title "Verordening (EU) 2016/631 (NC RfG)"@nl ;
     foaf:page <http://data.europa.eu/eli/reg/2016/631/oj> .
+
+:2mqeq a foaf:Document ;
+    dct:title "Verordening (EU) 2016/1388 (NC DCC)"@nl ;
+    foaf:page <http://data.europa.eu/eli/reg/2016/1388/oj> .
