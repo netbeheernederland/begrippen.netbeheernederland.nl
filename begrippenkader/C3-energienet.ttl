@@ -321,13 +321,6 @@
     skos:prefLabel "systeemvlak laagspanning"@nl ;
     adms:status status:submitted .
 
-:6n8tj a skos:Concept ;
-    skos:broader :a4ejc ;
-    skos:definition "bereik van overdruk waarin een systeem opereert"@nl ;
-    skos:inScheme <> ;
-    skos:prefLabel "drukniveau"@nl ;
-    adms:status status:superseded .
-
 :anskq a skos:Concept ;
     dct:source [
         a foaf:Document ;

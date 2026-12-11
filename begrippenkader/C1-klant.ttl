@@ -32,6 +32,14 @@
     skos:topConceptOf <> ;
     adms:status status:valid .
 
+:998qr a skos:Concept ;
+    dct:source :2i83j ;
+    skos:definition "weergave van een betalingsverplichting van of aan een klant"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "klantfactuur"@nl ;
+    skos:topConceptOf <> ;
+    adms:status status:valid .
+
 :grpae a skos:Concept ;
     dct:source :2i83j ;
     skos:definition "aan een klant gerichte officiële kennisgeving van een verandering in de status van een dienst"@nl ;
@@ -136,4 +144,59 @@
     skos:definition "transportovereenkomst met twee of meer aangeslotenen gezamenlijk, met betrekking tot twee of meer aansluitingen"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "groepstransportovereenkomst"@nl ;
+    adms:status status:submitted .
+
+:4ekc2 a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energieregeling incl. aanpassingen tijdsafhankelijke transporttarieven, artikel 1.1"@nl ;
+        foaf:page <https://www.internetconsultatie.nl/regeling_gegevensuitwisseling_energiewet/b1> ] ;
+    skos:broader :998qr ;
+    skos:definition "kosten die een systeembeheerder bij aangeslotenen op zijn systeem in rekening brengt voor het uitvoeren van wettelijke taken of verplichtingen"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "systeemkosten"@nl ;
+    adms:status status:submitted .
+
+:p9c84 a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energieregeling incl. aanpassingen tijdsafhankelijke transporttarieven, artikel 1.1"@nl ;
+        foaf:page <https://www.internetconsultatie.nl/regeling_gegevensuitwisseling_energiewet/b1> ] ;
+    skos:broader :4ekc2 ;
+    skos:definition "kosten die een distributiesysteembeheerder bij een eindafnemer met een kleine aansluiting in rekening brengt voor het transport van energie, waarvan de hoogte afhankelijk is van het afgenomen energievolume"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "verbruiksafhankelijke transportkosten"@nl ;
+    adms:status status:submitted .
+
+:2jcky a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energieregeling incl. aanpassingen tijdsafhankelijke transporttarieven, artikel 1.1"@nl ;
+        foaf:page <https://www.internetconsultatie.nl/regeling_gegevensuitwisseling_energiewet/b1> ] ;
+    skos:broader :p9c84 ;
+    skos:definition "verbruiksafhankelijke transportkosten voor een aansluiting die beschikt over een meetinrichting met communicatiefunctionaliteit waarvan de communicatiefunctionaliteit administratief is ingeschakeld"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "verbruiksafhankelijke tijdsafhankelijke transportkosten"@nl ;
+    adms:status status:submitted .
+
+:q3hp7 a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energieregeling incl. aanpassingen tijdsafhankelijke transporttarieven, artikel 1.1"@nl ;
+        foaf:page <https://www.internetconsultatie.nl/regeling_gegevensuitwisseling_energiewet/b1> ] ;
+    skos:broader :p9c84 ;
+    skos:definition "verbruiksafhankelijke transportkosten voor een aansluiting die beschikt over een meetinrichting zonder communicatiefunctionaliteit of waarvan de communicatiefunctionaliteit administratief is uitgeschakeld"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "verbruiksafhankelijke niet-tijdsafhankelijke transportkosten"@nl ;
+    adms:status status:submitted .
+
+:6rp4j a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energieregeling incl. aanpassingen tijdsafhankelijke transporttarieven, artikel 1.1"@nl ;
+        foaf:page <https://www.internetconsultatie.nl/regeling_gegevensuitwisseling_energiewet/b1> ] ;
+    skos:broader :p9c84 ;
+    skos:definition "verbruiksafhankelijke transportkosten ter verrekening van het verschil tussen het verbruik op basis van dagovergangsmeterstanden en de som van de kwartierverbruiken over dezelfde periode voor een aansluiting die beschikt over een meetinrichting met communicatiefunctionaliteit waarvan de communicatiefunctionaliteit administratief is ingeschakeld"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "transportkosten restvolume"@nl ;
     adms:status status:submitted .
