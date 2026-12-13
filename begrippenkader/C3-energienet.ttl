@@ -356,3 +356,15 @@
     skos:inScheme <> ;
     skos:prefLabel "systeemvlak lage druk"@nl ;
     adms:status status:submitted .
+
+:rcwa3 a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode elektriciteit 2026"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ] ;
+    skos:broader :9sgi2 ;
+    skos:definition "hulpmiddelen bij een aansluiting die de meetfunctionaliteit ondersteunen"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "primair deel van de meetinrichting"@nl ;
+    skos:scopeNote "Deze hulpmiddelen worden beheerd door de systeembeheerder en maken geen deel uit van de meetinrichting, beheerd door de meetverantwoordelijke partij."@nl ;
+    adms:status status:valid .

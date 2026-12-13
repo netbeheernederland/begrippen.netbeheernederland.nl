@@ -103,6 +103,17 @@
     skos:prefLabel "aangeslotene"@nl ;
     adms:status status:valid .
 
+:wtdt4 a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energiewet, artikel 1.1"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.1&z=2026-07-01&g=2026-07-01> ] ;
+    skos:broader :m9e2q ;
+    skos:definition "aangeslotene die energie koopt of wil kopen voor eigen huishoudelijk gebruik"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "huishoudelijk eindafnemer"@nl ;
+    adms:status status:valid .
+
 :3jypg a skos:Concept ;
     skos:broader :fqqa7 ;
     skos:definition "plek waar zich het overdrachtspunt van een aansluiting of systeemkoppeling bevindt"@nl ;
@@ -179,8 +190,7 @@
     skos:broader :rnny7 ;
     skos:definition "meetinrichting die voldoet aan het Besluit op afstand uitleesbare meetinrichtingen"@nl ;
     skos:inScheme <> ;
-    skos:prefLabel "op afstand uitleesbare kleinverbruikmeetinrichting"@nl ;
-    skos:scopeNote "(Mogelijk enige) deel van een op afstand uitleesbare kleinverbruikmeetinrichting is de comptabele energiehoeveelheidsmeter met communicatiefunctionaliteit. Deze staat ook wel bekend als slimme meter."@nl ;
+    skos:prefLabel "kleinverbruikmeetinrichting met communicatiefunctionaliteit"@nl ;
     adms:status status:valid .
 
 :at98s a skos:Concept ;
@@ -458,6 +468,17 @@
     skos:prefLabel "productie-installatie"@nl ;
     adms:status status:valid .
 
+:4ceze a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Regeling garanties van oorsprong"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0035971&g=2026-09-02> ] ;
+    skos:broader :kqpi3 ;
+    skos:definition "installatie voor het produceren van energie met een garantie van oorsprong"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "GvO-installatie"@nl ;
+    adms:status status:valid .
+
 :masrd a skos:Concept ;
     skos:altLabel "KVB"@nl ;
     skos:broader :gnhiy ;
@@ -491,6 +512,13 @@
     skos:inScheme <> ;
     skos:prefLabel "kleinverbruikmeetinrichting"@nl ;
     adms:status status:valid .
+
+:j7dtx a skos:Concept ;
+    skos:broader :877a7 ;
+    skos:definition "meetinrichting bij een grootverbruikaansluiting of systeemkoppeling"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "grootverbruikmeetinrichting"@nl ;
+    adms:status status:submitted .
 
 :tc4xn a skos:Concept ;
     dct:source [
@@ -599,6 +627,17 @@
     skos:inScheme <> ;
     skos:prefLabel "bieding redispatch"@nl ;
     skos:scopeNote "Een prognose wordt op de dag voorafgaand aan het transport ingediend."@nl ;
+    adms:status status:submitted .
+
+:phw6y a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Systeemcode elektriciteit 2026, bijlage 6"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052336&bijlage=6&z=2026-10-01&g=2026-10-01> ] ;
+    skos:broader :39t96 ;
+    skos:definition "dienst waarbij één of meer aangeslotenen, eventueel vertegenwoordigd door een congestiebeheersdienstverlener, op verzoek van de systeembeheerder de belasting op één of meer aansluitingen tijdelijk boven of beneden een bepaalde grens houden ten behoeve van congestiebeheersing"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "capaciteitssturingsdienst"@nl ;
     adms:status status:submitted .
 
 :kwdt2 a skos:Concept ;
@@ -735,3 +774,73 @@
     skos:inScheme <> ;
     skos:prefLabel "transporttariefperiode"@nl ;
     adms:status status:submitted .
+
+:rt6rw a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Energiewet, artikel 1.1"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0050714&hoofdstuk=1&artikel=1.1&z=2026-07-01&g=2026-07-01> ] ;
+    skos:altLabel "netkoppeling"@nl ;
+    skos:broader :gnhiy ;
+    skos:definition "recht op het gebruik van één of meer verbindingen tussen twee energienetten, niet zijnde gesloten systemen, of tussen een energienet en een interconnectorsysteem"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "systeemkoppeling"@nl ;
+    skos:scopeNote "In deze definitie is een systeemkoppeling een gebruiksrecht op één of meer verbindingen, zoals een appartementsrecht een gebruiksrecht is op één of meer delen van een gebouw. Dit onderscheid tussen de systeemkoppeling als gebruiksrecht en de verbindingen waar dat recht op rust, maakt de systeemkoppeling eenduidig identificeerbaar."@nl ;
+    adms:status status:valid .
+
+:4aypb a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode gas TSB en DSB"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052329&z=2026-02-21&g=2026-02-21> ] ;
+    skos:broader :tibcm ;
+    skos:definition "werkelijk gemeten gasafname in m3(n;35;17) in de meest recente twaalf volledige gasmaanden voor telemetrieverbruikers"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "jaarverbruik telemetrieverbruikers"@nl ;
+    adms:status status:valid .
+
+:xeca4 a skos:Concept ;
+    skos:broader :tibcm ;
+    skos:definition "cumulatieve hoeveelheid uitgewisselde energie zoals officieel bepaald door de bevoegde partij op basis van metingen afkomstig van een specifiek telwerk van een meetinrichting"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "vastgestelde meterstand"@nl ;
+    skos:scopeNote "Een vastgestelde meterstand is in principe gelijk aan de daadwerkelijke stand van het telwerk op dat moment, maar kan in het geval van bijvoorbeeld ontbrekende metingen ook geschat zijn."@nl ;
+    adms:status status:valid .
+
+:6zpkh a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Meetcode gas, artikel 5.2.3"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0037925&artikel=5.2.3&g=2025-05-08> ] ;
+    skos:broader :tibcm ;
+    skos:definition "hoeveelheid uitgewisselde energie gelijk aan het verschil tussen het volume bepaald op basis van laagfrequente metingen en het volume bepaald op basis van hoogfrequente metingen over dezelfde periode"@nl ;
+    skos:inScheme <> ;
+    skos:prefLabel "restvolume"@nl ;
+    skos:scopeNote "Betreft bijvoorbeeld het verschil tussen het volume berekend uit twee opeenvolgende dagovergangsmeterstanden en de som van de kwartiervolumes over diezelfde dag. Dit volume kan zowel positief als negatief zijn."@nl,
+        "Niet te verwarren met restantvolume."@nl ;
+    adms:status status:valid .
+
+:3d2kq a skos:Concept ;
+    skos:broader :tibcm ;
+    skos:altLabel "kWmax"@nl ;
+    skos:definition "hoogste daadwerkelijk opgetreden energie-uitwisseling per tijdseenheid, gemiddeld over een meetperiode"@nl ;
+    skos:prefLabel "piekbelasting"@nl ;
+    skos:scopeNote "Onderscheidt zich van de gecontracteerde transportcapaciteit doordat het de feitelijk gerealiseerde waarde betreft. Bij elektriciteit wordt dit doorgaans bepaald per kwartier, bij gas per uur."@nl ;
+    adms:status status:valid .
+
+:bk4n8 a skos:Concept ;
+    skos:broader :tibcm ;
+    skos:definition "factor die een gemeten hoeveelheid gas omrekent naar een volume met een genormeerde energie-inhoud, op basis van de calorische waarde van het gas in een specifiek systeemgebied of gesloten systeem"@nl ;
+    skos:prefLabel "calorische omrekenfactor"@nl ;
+    skos:scopeNote "In Nederland wordt hiermee een gemeten volume in kubieke meters (m3) omgerekend naar normaal kubieke meters met de referentieverbrandingswaarde van Groningengas (m3(n;35,17))."@nl ;
+    adms:status status:valid .
+
+:6mcjr a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "Begrippencode gas TSB en DSB"@nl ;
+        foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052329&z=2026-02-21&g=2026-02-21> ] ;
+    skos:broader :3d2kq ;
+    skos:definition "hoogste daadwerkelijk opgetreden gasafname in genormeerde kubieke meters per uur (m3(n;35,17)/uur) gedurende de drie recentste volledig verstreken wintermaanden, bij een telemetrieverbruiker of ten behoeve van het systeemverlies van een distributiesysteembeheerder"@nl ;
+    skos:prefLabel "maxverbruik"@nl ;
+    adms:status status:valid .
