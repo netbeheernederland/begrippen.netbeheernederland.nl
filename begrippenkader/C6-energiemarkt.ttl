@@ -188,9 +188,10 @@
         foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052320&z=2026-07-09&g=2026-07-09> ] ;
     skos:altLabel "slimme meter"@nl ;
     skos:broader :rnny7 ;
-    skos:definition "meetinrichting die voldoet aan het Besluit op afstand uitleesbare meetinrichtingen"@nl ;
+    skos:definition "kleinverbruikmeetinrichting met functionaliteit voor het verzenden en ontvangen van gegevens voor informatie-, monitoring- en controledoeleinden door middel van een vorm van elektronische communicatie"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "kleinverbruikmeetinrichting met communicatiefunctionaliteit"@nl ;
+    skos:scopeNote "Dit omvat zowel een meter met interne communicatiemodule als het samenstel van een meter en een externe communicatiemodule."@nl ;
     adms:status status:valid .
 
 :at98s a skos:Concept ;

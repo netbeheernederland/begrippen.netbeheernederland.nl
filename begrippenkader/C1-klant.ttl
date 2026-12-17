@@ -166,6 +166,7 @@
     skos:definition "kosten die een distributiesysteembeheerder bij een eindafnemer met een kleine aansluiting in rekening brengt voor het transport van energie, waarvan de hoogte afhankelijk is van het afgenomen energievolume"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "verbruiksafhankelijke transportkosten"@nl ;
+    skos:scopeNote "Hoewel de Energieregeling de term 'verbruiksafhankelijke transportkosten' hanteert, wordt dit uitsluitend berekend over de afname vanaf het energienet (en niet over het eigen verbruik achter de meter)."@nl ;
     adms:status status:submitted .
 
 :2jcky a skos:Concept ;
@@ -191,12 +192,20 @@
     adms:status status:submitted .
 
 :6rp4j a skos:Concept ;
-    dct:source [
-        a foaf:Document ;
-        dct:title "Energieregeling incl. aanpassingen tijdsafhankelijke transporttarieven, artikel 1.1"@nl ;
-        foaf:page <https://www.internetconsultatie.nl/regeling_gegevensuitwisseling_energiewet/b1> ] ;
     skos:broader :p9c84 ;
     skos:definition "verbruiksafhankelijke transportkosten ter verrekening van het verschil tussen het verbruik op basis van dagovergangsmeterstanden en de som van de kwartierverbruiken over dezelfde periode voor een aansluiting die beschikt over een meetinrichting met communicatiefunctionaliteit waarvan de communicatiefunctionaliteit administratief is ingeschakeld"@nl ;
     skos:inScheme <> ;
-    skos:prefLabel "transportkosten restvolume"@nl ;
+    skos:prefLabel "transportkosten restverbruik"@nl ;
+    adms:status status:submitted .
+
+:z6pkn a skos:Concept ;
+    dct:source [
+        a foaf:Document ;
+        dct:title "concept Regeling gegevensuitwisseling Energiewet, artikel 2.2 lid 10 en artikel 3.13"@nl ;
+        foaf:page <https://www.internetconsultatie.nl/regeling_gegevensuitwisseling_energiewet/b1> ] ;
+    skos:altLabel "VVT"@nl ;
+    skos:broader :p9c84 ;
+    skos:definition "prognose van de verbruiksafhankelijke transportkosten voor elektriciteit over een periode van twaalf maanden voor een kleine aansluiting, gebaseerd op het meest recente afgenomen volume en de meest recent vastgestelde transporttarieven"@nl ;
+    skos:prefLabel "verwachte verbruiksafhankelijke transportkosten"@nl ;
+    skos:scopeNote "Indien minder dan twaalf maanden historie beschikbaar is (zoals bij een nieuwe aansluiting), wordt voor het ontbrekende deel gerekend met het standaardjaarvolume afname (SJA). Het bedrag (exclusief btw) dient als basis voor de maandelijkse voorlopige afdracht tussen distributiesysteembeheerder en leverancier en voor het bepalen van het termijnbedrag richting de eindafnemer."@nl ;
     adms:status status:submitted .
