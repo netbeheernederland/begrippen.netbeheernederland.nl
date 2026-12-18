@@ -164,7 +164,7 @@
         foaf:page <https://www.internetconsultatie.nl/regeling_gegevensuitwisseling_energiewet/b1> ] ;
     skos:altLabel "verbruiksafhankelijke transportkosten"@nl ;
     skos:broader :4ekc2 ;
-    skos:definition "kosten die een distributiesysteembeheerder bij een eindafnemer met een kleine aansluiting in rekening brengt voor het transport van energie, waarvan de hoogte afhankelijk is van het afgenomen energievolume"@nl ;
+    skos:definition "kosten die een distributiesysteembeheerder bij een eindafnemer met een kleine aansluiting in rekening brengt voor het transport van energie, waarvan de hoogte afhankelijk is van het uitgewisselde energievolume"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "volumeafhankelijke transportkosten"@nl ;
     adms:status status:submitted .

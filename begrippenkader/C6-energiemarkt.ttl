@@ -795,7 +795,7 @@
         dct:title "Begrippencode gas TSB en DSB"@nl ;
         foaf:page <https://wetten.overheid.nl/jci1.3:c:BWBR0052329&z=2026-02-21&g=2026-02-21> ] ;
     skos:broader :tibcm ;
-    skos:definition "werkelijk gemeten gasafname in m3(n;35;17) in de meest recente twaalf volledige gasmaanden voor telemetrieverbruikers"@nl ;
+    skos:definition "werkelijk gemeten gasafname in m3(n;35,17) in de meest recente twaalf volledige gasmaanden voor telemetrieverbruikers"@nl ;
     skos:inScheme <> ;
     skos:prefLabel "jaarverbruik telemetrieverbruikers"@nl ;
     adms:status status:valid .
